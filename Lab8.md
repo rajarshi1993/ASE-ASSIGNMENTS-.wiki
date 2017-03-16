@@ -19,13 +19,7 @@ Location
 EventPlanner
 [[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/markersData.JPG]]
 
-WireFrames
-[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/wireframes/homePagewireframe.jpg]]
 
-
-[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/wireframes/loginwireframe.jpg]]
-
-[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/wireframes/registerwireframe.jpg]]
 
 Mobile View
 
