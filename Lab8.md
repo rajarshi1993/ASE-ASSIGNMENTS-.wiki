@@ -47,7 +47,7 @@ Location in Browser
 
 Yslow to analyze the performance of html
 
-[[[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/PerformanceTest.PNG]]]]
+[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/PerformanceTest.PNG]]
 LoginPage Statistics
 [[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/LoginPageSlow.PNG]]
 
