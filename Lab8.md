@@ -49,7 +49,7 @@ FaceBook Oath
 
 Location in Browser
 
-[[[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/Location.png]]
+[[https://github.com/rajarshi1993/ASE-ASSIGNMENTS-/blob/master/Lab8/Documentation/Location.png]]
 
 Yslow to analyze the performance of html
 
